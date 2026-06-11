@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Интерактивный калькулятор</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-labelledby="calculator-title">
+      <h1 id="calculator-title">Интерактивный калькулятор</h1>
+
+      <div class="inputs">
+        <label>
+          Первое число
+          <input id="first-number" type="text" inputmode="decimal" placeholder="Например, 12" />
+        </label>
+
+        <label>
+          Второе число
+          <input id="second-number" type="text" inputmode="decimal" placeholder="Например, 4" />
+        </label>
+      </div>
+
+      <div class="actions" aria-label="Математические операции">
+        <button type="button" data-operation="sum">Сумма</button>
+        <button type="button" data-operation="difference">Разность</button>
+        <button type="button" data-operation="product">Произведение</button>
+        <button type="button" data-operation="division">Деление</button>
+      </div>
+
+      <output id="result" class="result" aria-live="polite">Результат</output>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
